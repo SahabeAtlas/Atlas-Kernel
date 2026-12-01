@@ -2,4 +2,4 @@
 atlas kernel repository
 
 #Open Source Files Used
-UEFI-helloworld by @
+UEFI-helloworld by @badcf00d
